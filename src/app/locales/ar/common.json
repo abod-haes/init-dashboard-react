@@ -1,0 +1,26 @@
+{
+  "labels": {
+    "important": "مهم",
+    "urgent": "عاجل",
+    "vip": "VIP",
+    "followUp": "متابعة",
+    "pending": "قيد الانتظار"
+  },
+  "actions": {
+    "add": "إضافة",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "update": "تحديث",
+    "cancel": "إلغاء",
+    "back": "عودة"
+  },
+  "table": {
+    "actions": "إجراءات",
+    "empty": "لا توجد بيانات بعد"
+  },
+  "form": {
+    "noEditableFields": "لم يتم استنتاج حقول قابلة للتعديل من body الخاص بـ Postman.",
+    "createDescription": "إنشاء سجل جديد.",
+    "updateDescription": "تحديث السجل الحالي."
+  }
+}

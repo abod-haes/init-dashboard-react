@@ -1,0 +1,26 @@
+{
+  "labels": {
+    "important": "Important",
+    "urgent": "Urgent",
+    "vip": "VIP",
+    "followUp": "Follow-up",
+    "pending": "Pending"
+  },
+  "actions": {
+    "add": "Add",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "cancel": "Cancel",
+    "back": "Back"
+  },
+  "table": {
+    "actions": "Actions",
+    "empty": "No data yet"
+  },
+  "form": {
+    "noEditableFields": "No editable fields were inferred from the Postman request body.",
+    "createDescription": "Create a new record.",
+    "updateDescription": "Update the existing record."
+  }
+}

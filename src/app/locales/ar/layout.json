@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "لوحة التحكم",
+    "subtitle": "لوحة الإدارة"
+  },
+  "header": {
+    "searchInput": "بحث",
+    "searchPlaceholder": "ابحث عن اسم النزيل أو الحجز...",
+    "searchLoading": "جارٍ البحث...",
+    "searchNoResults": "لا توجد نتائج",
+    "searchError": "حدث خطأ أثناء البحث",
+    "searchResultFallbackTitle": "نتيجة بدون اسم",
+    "notifications": "الإشعارات",
+    "helpCenter": "مركز المساعدة"
+  },
+  "language": {
+    "menuLabel": "اختيار اللغة",
+    "arabicName": "العربية",
+    "englishName": "الإنجليزية"
+  },
+  "mobile": {
+    "openNavigation": "فتح التنقل"
+  }
+}

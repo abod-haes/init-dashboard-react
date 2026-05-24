@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "Dashboard",
+    "subtitle": "Admin Panel"
+  },
+  "header": {
+    "searchInput": "Search",
+    "searchPlaceholder": "Search by guest or reservation...",
+    "searchLoading": "Searching...",
+    "searchNoResults": "No results found",
+    "searchError": "Something went wrong while searching",
+    "searchResultFallbackTitle": "Unnamed result",
+    "notifications": "Notifications",
+    "helpCenter": "Help Center"
+  },
+  "language": {
+    "menuLabel": "Choose language",
+    "arabicName": "Arabic",
+    "englishName": "English"
+  },
+  "mobile": {
+    "openNavigation": "Open navigation"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "page": {
+    "title": "المشاريع",
+    "description": "إدارة المشاريع وإضافة وتعديل بياناتها"
+  },
+  "table": {
+    "columns": {
+      "sectionId": "رقم القسم",
+      "status": "الحالة",
+      "lat": "خط العرض",
+      "lng": "خط الطول",
+      "isFeatured": "مميز",
+      "sortOrder": "ترتيب العرض",
+      "isActive": "نشط",
+      "translations": "الترجمات",
+      "media": "الوسائط",
+      "mapAreas": "مناطق الخريطة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث"
+    }
+  },
+  "form": {
+    "fields": {
+      "sectionId": "رقم القسم",
+      "status": "الحالة",
+      "lat": "خط العرض",
+      "lng": "خط الطول",
+      "isFeatured": "مميز",
+      "sortOrder": "ترتيب العرض",
+      "isActive": "نشط"
+    }
+  },
+  "view": {
+    "title": "تفاصيل المشروع"
+  }
+}

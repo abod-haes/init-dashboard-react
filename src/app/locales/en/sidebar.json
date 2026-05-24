@@ -1,0 +1,20 @@
+{
+  "closeNavigation": "Close navigation",
+  "items": {
+    "projects": "Projects"
+  },
+  "user": {
+    "guestName": "Signed in user",
+    "guestRole": "Account",
+    "menuAriaLabel": "Open user menu",
+    "profile": "Profile",
+    "logout": "Logout",
+    "logoutConfirm": {
+      "title": "Confirm logout",
+      "description": "Are you sure you want to log out from your account?",
+      "confirm": "Logout",
+      "confirming": "Logging out...",
+      "cancel": "Cancel"
+    }
+  }
+}

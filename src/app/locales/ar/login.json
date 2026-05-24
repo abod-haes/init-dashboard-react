@@ -1,0 +1,9 @@
+{
+  "title": "تسجيل الدخول",
+  "description": "أدخل البريد الإلكتروني وكلمة المرور للمتابعة.",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "emailPlaceholder": "mohammad@example.com",
+  "passwordPlaceholder": "••••••••",
+  "submit": "متابعة"
+}

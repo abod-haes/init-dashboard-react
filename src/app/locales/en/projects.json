@@ -1,0 +1,36 @@
+{
+  "page": {
+    "title": "Projects",
+    "description": "Manage projects and maintain their details"
+  },
+  "table": {
+    "columns": {
+      "sectionId": "Section ID",
+      "status": "Status",
+      "lat": "Latitude",
+      "lng": "Longitude",
+      "isFeatured": "Featured",
+      "sortOrder": "Sort Order",
+      "isActive": "Active",
+      "translations": "Translations",
+      "media": "Media",
+      "mapAreas": "Map Areas",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At"
+    }
+  },
+  "form": {
+    "fields": {
+      "sectionId": "Section ID",
+      "status": "Status",
+      "lat": "Latitude",
+      "lng": "Longitude",
+      "isFeatured": "Featured",
+      "sortOrder": "Sort Order",
+      "isActive": "Active"
+    }
+  },
+  "view": {
+    "title": "Project Details"
+  }
+}
